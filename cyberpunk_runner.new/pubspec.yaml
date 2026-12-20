@@ -1,0 +1,16 @@
+name: cyberpunk_runner
+description: Cyberpunk Runner - a 2D three-lane endless runner built with Flutter and Flame.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0              # game engine: game loop, components
+  shared_preferences: ^2.2.0  # saves high score and coins on the phone
+
+flutter:
+  uses-material-design: true
