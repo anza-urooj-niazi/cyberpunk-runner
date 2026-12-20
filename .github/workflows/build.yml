@@ -21,10 +21,12 @@ jobs:
           channel: stable
 
       - run: flutter pub get
+        working-directory: cyberpunk_runner.new
 
       - run: flutter build apk --release
+        working-directory: cyberpunk_runner.new
 
       - uses: actions/upload-artifact@v4
         with:
           name: cyberpunk-runner-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: cyberpunk_runner.new/build/app/outputs/flutter-apk/app-release.apk
